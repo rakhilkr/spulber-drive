@@ -1,0 +1,1 @@
+<resources><string name="app_name">Spulber Drive</string><color name="teal">#07474B</color><style name="Game" parent="android:Theme.Material.NoActionBar.Fullscreen"><item name="android:windowBackground">@color/teal</item><item name="android:windowLayoutInDisplayCutoutMode" xmlns:tools="http://schemas.android.com/tools" tools:targetApi="28">shortEdges</item></style></resources>
